@@ -6,7 +6,7 @@ title: "Formalize NP versus P/poly in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 3
+downstream: 6
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/np-vs-ppoly/#step-pm-013-formalize"
@@ -30,6 +30,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of NP vers
 
 - [[programs/np-vs-ppoly/pm-013-frontier|Map barriers, subcases & attack frontier for NP versus P/poly]]
 - [[programs/np-vs-ppoly/frt_17e63d413768|Push the frontier: NP versus P/poly]]
+- [[programs/np-vs-ppoly/frt_8da8aa5ee5e2|Push the frontier: NP versus P/poly]]
 
 <!-- agihome:end -->
 

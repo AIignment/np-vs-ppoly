@@ -29,6 +29,9 @@ Determine the truth of NP subseteq P/poly. Here NP consists of languages over fi
 - [[programs/np-vs-ppoly/pm-013-frontier|Map barriers, subcases & attack frontier for NP versus P/poly]] `verified` · w30
 - [[programs/np-vs-ppoly/frt_17e63d413768|Push the frontier: NP versus P/poly]] `verified` · w60
 - [[programs/np-vs-ppoly/task_55bdb93456a0a3db|Audit the unrestricted verifier in the recorded InNP proposition]] `verified` · w10
+- [[programs/np-vs-ppoly/frt_8da8aa5ee5e2|Push the frontier: NP versus P/poly]] `verified` · w60
+- [[programs/np-vs-ppoly/task_7aba5284b9482164|Characterize polynomial-advice NP via polynomial-size verifier circuits]] `verified` · w10
+- [[programs/np-vs-ppoly/task_2ac1dc7635a0bca5|Show how NP circuit containment extends to polynomial advice]] `verified` · w10
 
 <!-- agihome:end -->
 
